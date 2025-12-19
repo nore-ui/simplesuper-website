@@ -1,0 +1,331 @@
+<section class="contact-section">
+  <div class="contact-wrapper">
+
+
+    <div class="contact-info">
+      <h3>Let’s Discuss Your Project</h3>
+      <p>
+        Are you ready to embark on a digital journey with BSS?
+        Our experts are here to guide you with enterprise-grade
+        solutions tailored to your business needs.
+      </p>
+
+      <ul>
+        <li><i class="fas fa-map-marker-alt"></i> Dubai Silicon Oasis, UAE</li>
+        <li><i class="fas fa-phone"></i> +971 56 108 5856</li>
+        <li><i class="fas fa-envelope"></i> consult@bssuniversal.com</li>
+      </ul>
+    </div>
+
+    
+    <div class="contact-form">
+      <form>
+        <div class="form-row">
+          <input type="text" placeholder="Full Name" required>
+          <input type="email" placeholder="Email Address" required>
+        </div>
+
+        <div class="form-row">
+          <input type="text" placeholder="Company Name">
+          <input type="tel" placeholder="Phone Number">
+        </div>
+
+        <textarea placeholder="Your Message"></textarea>
+
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
+
+  </div>
+</section>
+<section class="bss-faq">
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="faq-grid">
+
+    <!-- LEFT COLUMN -->
+    <div class="faq-col">
+
+      <div class="faq-item">
+        <div class="faq-question">
+          How can I contact BSS Universal for immediate support?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          You can contact us through our website contact form or email our support team for immediate assistance.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          What information should I include when submitting a business inquiry?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          Please include your business details, project requirements, timeline, and contact information.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          Does BSS Universal offer free consultations for new clients?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          Yes, we offer an initial consultation to understand your business needs and objectives.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          What type of digital and IT services does BSS Universal provide?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          We provide software development, cloud services, cybersecurity, QA, data analytics, and ERP solutions.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          Where are BSS Universal’s global offices located?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          BSS Universal operates globally with teams serving clients across multiple regions.
+        </div>
+      </div>
+
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="faq-col">
+
+      <div class="faq-item">
+        <div class="faq-question">
+          What is the typical response time after submitting a contact request?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          Our team typically responds within 24 business hours.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          Can I schedule an in-person meeting with your team?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          Yes, meetings can be scheduled based on availability and project requirements.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          How does BSS Universal handle confidential project information?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          We strictly follow NDAs and enterprise-level security practices to protect client data.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          Who should I contact for partnership opportunities?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          Please reach out through our partnerships page or contact form.
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-question">
+          Does BSS Universal offer support outside regular business hours?
+          <span>+</span>
+        </div>
+        <div class="faq-answer">
+          Yes, extended and 24/7 support is available for selected services.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+ .bss-faq {
+  padding: 100px 80px;
+  background: #ffffff;
+  font-family: 'Poppins', sans-serif;
+}
+
+.bss-faq h2 {
+  font-size: 40px;
+  margin-bottom: 60px;
+  color: #000;
+}
+
+/* GRID */
+.faq-grid {
+  max-width: 1320px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+/* FAQ ITEM */
+.faq-item {
+  background: #f2f2f2;
+  margin-bottom: 20px;
+  padding: 22px 26px;
+  cursor: pointer;
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.faq-question span {
+  font-size: 26px;
+  font-weight: 400;
+  transition: transform 0.3s;
+}
+
+/* ANSWER */
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  font-size: 15px;
+  line-height: 1.7;
+  color: #333;
+  transition: max-height 0.4s ease;
+  margin-top: 10px;
+}
+
+/* ACTIVE */
+.faq-item.active .faq-answer {
+  max-height: 200px;
+}
+
+.faq-item.active .faq-question span {
+  transform: rotate(45deg);
+}
+
+/* RESPONSIVE */
+@media (max-width: 992px) {
+  .faq-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bss-faq {
+    padding: 80px 24px;
+  }
+}
+
+.contact-section{
+  background:#f5f7fb;
+  padding:90px 20px;
+}
+
+.contact-wrapper{
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:center;
+}
+
+ 
+.contact-info h3{
+  font-size:36px;
+  color:#24346a;
+  margin-bottom:20px;
+}
+
+.contact-info p{
+  font-size:17px;
+  color:#666;
+  line-height:1.7;
+  margin-bottom:30px;
+}
+
+.contact-info ul{
+  list-style:none;
+}
+
+.contact-info li{
+  font-size:16px;
+  color:#333;
+  margin-bottom:15px;
+}
+
+.contact-info i{
+  color:#f37021;
+  margin-right:10px;
+}
+
+ 
+.contact-form{
+  background:#fff;
+  padding:40px;
+  border-radius:8px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.12);
+}
+
+.contact-form form{
+  width:100%;
+}
+
+.form-row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+  margin-bottom:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+  width:100%;
+  padding:14px 15px;
+  border:1px solid #ddd;
+  border-radius:4px;
+  font-size:15px;
+}
+
+.contact-form textarea{
+  resize:none;
+  height:130px;
+  margin-bottom:20px;
+}
+
+.contact-form button{
+  background:#f37021;
+  color:#fff;
+  border:none;
+  padding:14px 30px;
+  font-size:15px;
+  border-radius:4px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.contact-form button:hover{
+  background:#d85f18;
+}
+ 
+@media(max-width:900px){
+  .contact-wrapper{
+    grid-template-columns:1fr;
+  }
+}
+
+</style>

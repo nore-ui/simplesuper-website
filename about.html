@@ -1,0 +1,163 @@
+ <section class="support-bg">
+  <div class="support-overlay">
+
+    <div class="support-header">
+      <h2>
+        Connect With Our <br>
+        <span>Customer Support Team</span>
+      </h2>
+      <p>
+        The operating hours of our company are from 9 AM to 6 PM Eastern Time (ET)
+        on weekdays and from 9 AM to 5 PM ET on weekends.
+      </p>
+    </div>
+
+    <div class="support-grid">
+
+      
+      <a href="#" class="support-card">
+        <div class="icon">💬</div>
+        <h3>Live online assistance</h3>
+        <p>
+          Chat functionality is available only on premium subscriptions.
+          Kindly authenticate to access live chat.
+        </p>
+        <span class="card-link">Log in <span>→</span></span>
+      </a>
+
+      
+      <a href="mailto:consult@bssuniversal.com" class="support-card">
+        <div class="icon">📧</div>
+        <h3>Customer support via email</h3>
+        <p>
+          Prefer email communication? Contact us and we will promptly
+          respond to your inquiry.
+        </p>
+        <span class="card-link">Send Email <span>→</span></span>
+      </a>
+
+      
+      <a href="#" class="support-card">
+        <div class="icon">🛠️</div>
+        <h3>Support Center</h3>
+        <p>
+          Our support center operates 24/7 providing expert consultation
+          whenever you need assistance.
+        </p>
+        <span class="card-link">Visit Support Center <span>→</span></span>
+      </a>
+
+    </div>
+  </div>
+</section>
+<style>
+.support-bg{
+  background:url("https://images.unsplash.com/photo-1521791136064-7986c2920216");
+  background-size:cover;
+  background-position:center;
+  padding:120px 20px;
+  position:relative;
+}
+
+.support-overlay{
+  background:rgba(255,255,255,0.92);
+  padding:100px 20px;
+}
+
+
+.support-header{
+  text-align:center;
+  max-width:1000px;
+  margin:0 auto 70px;
+}
+
+.support-header h2{
+  font-size:52px;
+  color:#24346a;
+  font-weight:700;
+}
+
+.support-header h2 span{
+  color:#f37021;
+}
+
+.support-header p{
+  font-size:18px;
+  color:#666;
+  margin-top:25px;
+  line-height:1.7;
+}
+
+
+.support-grid{
+  max-width:1200px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:30px;
+}
+
+
+.support-card{
+  background:#f1f1f1;
+  padding:45px 35px;
+  border-radius:10px;
+  text-align:center;
+  text-decoration:none;
+  transition:all 0.4s ease;
+  color:#333;
+  position:relative;
+}
+
+.support-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 20px 40px rgba(0,0,0,0.15);
+  background:#fff;
+}
+.support-card .icon{
+  font-size:42px;
+  margin-bottom:20px;
+  color:#f37021;
+}
+
+
+.support-card h3{
+  font-size:24px;
+  color:#24346a;
+  margin-bottom:18px;
+}
+
+.support-card p{
+  font-size:16px;
+  color:#666;
+  line-height:1.7;
+  margin-bottom:30px;
+}
+
+ 
+.card-link{
+  font-size:16px;
+  font-weight:600;
+  color:#24346a;
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+}
+
+.card-link span{
+  transition:transform 0.3s ease;
+}
+
+.support-card:hover .card-link span{
+  transform:translateX(6px);
+  color:#f37021;
+}
+
+ 
+@media(max-width:900px){
+  .support-header h2{
+    font-size:38px;
+  }
+}
+
+</style>

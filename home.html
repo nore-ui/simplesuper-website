@@ -1,0 +1,178 @@
+ <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Premium Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif}
+    body{background:#0f0f0f;color:#fff;line-height:1.6;scroll-behavior:smooth}
+    :root{--primary:#ff6a00;--dark:#0f0f0f;--muted:#aaa;--card:#1a1a1a}
+
+    /* NAV */
+    nav{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:20px 60px;background:rgba(0,0,0,0.5);backdrop-filter:blur(8px);z-index:100;transition:0.3s}
+    nav.sticky{background:var(--primary)}
+    nav a.logo{font-size:28px;font-weight:700;color:var(--primary);text-decoration:none}
+    nav ul{display:flex;gap:30px;list-style:none}
+    nav ul li a{text-decoration:none;color:#fff;font-weight:500;transition:.3s}
+    nav ul li a:hover{color:var(--primary)}
+
+    /* Hero */
+    .hero{height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:0 20px;position:relative;overflow:hidden}
+    .slide{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;transition:1s}
+    .slide.active{opacity:1}
+    .hero::after{content:'';position:absolute;inset:0;background:rgba(0,0,0,0.5)}
+    .hero-content{position:relative;z-index:2;max-width:700px}
+    .hero h1{font-size:55px;font-weight:700;margin-bottom:10px}
+    .hero span{color:var(--primary)}
+    .hero p{font-size:18px;color:#ddd;margin-bottom:25px}
+    .btn{display:inline-block;background:var(--primary);padding:12px 25px;color:#fff;border-radius:8px;text-decoration:none;font-weight:600;transition:.3s}
+    .btn:hover{transform:scale(1.05)}
+
+    /* About */
+    .section{padding:100px 60px}
+    .about{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+    .about img{width:100%;border-radius:12px;transition:transform 0.5s}
+    .about img:hover{transform:scale(1.05)}
+    .about h2{font-size:34px;margin-bottom:15px}
+    .about p{color:#ccc}
+
+    /* Skills */
+    .skills h2{text-align:center;font-size:34px;margin-bottom:40px}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+    .skill-box{background:var(--card);padding:25px;border-radius:12px;text-align:center;border:1px solid #222;transition:transform 0.4s}
+    .skill-box:hover{transform:translateY(-10px)}
+    .skill-box h3{color:var(--primary);margin-bottom:8px}
+
+    /* Projects */
+    .projects h2{text-align:center;font-size:34px;margin-bottom:40px}
+    .project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+    .project{position:relative;border-radius:12px;overflow:hidden;cursor:pointer}
+    .project img{width:100%;height:100%;object-fit:cover;transition:.4s}
+    .project:hover img{transform:scale(1.1)}
+    .project-name{position:absolute;bottom:0;left:0;right:0;padding:15px;background:linear-gradient(transparent,rgba(0,0,0,0.8));color:#fff;font-weight:600}
+
+    /* Contact */
+    .contact h2{text-align:center;font-size:34px;margin-bottom:20px}
+    form{max-width:500px;margin:auto;display:flex;flex-direction:column;gap:15px}
+    input,textarea{padding:12px;border:none;border-radius:8px;background:var(--card);color:#fff}
+    button{padding:12px;background:var(--primary);border:none;border-radius:8px;color:#fff;font-size:16px;font-weight:600;cursor:pointer;transition:.3s}
+    button:hover{transform:scale(1.05)}
+
+    /* Footer */
+    footer{text-align:center;padding:20px;background:#000;margin-top:40px;color:#ccc}
+
+    /* WhatsApp Floating */
+    .whatsapp{position:fixed;bottom:25px;right:25px;background:#25D366;color:#fff;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:28px;box-shadow:0 5px 15px rgba(0,0,0,0.3);z-index:100}
+
+    @media(max-width:900px){.about{grid-template-columns:1fr}.skills-grid{grid-template-columns:1fr 1fr}.project-grid{grid-template-columns:1fr 1fr}}
+    @media(max-width:600px){nav{padding:15px 20px}.skills-grid{grid-template-columns:1fr}.project-grid{grid-template-columns:1fr}.hero h1{font-size:38px}}
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="#" class="logo">MyPortfolio</a>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Slider -->
+  <section class="hero" id="home">
+    <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1521737604893-d14cc237f11d?q=80&w=1200')"></div>
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200')"></div>
+    <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=1200')"></div>
+    <div class="hero-content">
+      <h1>Hi, I'm <span>Noreen Siddique</span></h1>
+      <p>A Creative Web Developer & Designer building modern digital experiences.</p>
+      <a href="#projects" class="btn">View My Work</a>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="section about" id="about">
+    <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?q=80&w=1200" />
+    <div>
+      <h2>About Me</h2>
+      <p>I am a passionate web developer who creates modern, clean, and professional websites with strong UI/UX design. Let's build something amazing together!</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section skills" id="skills">
+    <h2>My Skills</h2>
+    <div class="skills-grid">
+      <div class="skill-box"><h3>HTML</h3><p>Professional quality structure</p></div>
+      <div class="skill-box"><h3>CSS</h3><p>Pixel-perfect responsive design</p></div>
+      <div class="skill-box"><h3>JavaScript</h3><p>Interactive & dynamic functions</p></div>
+      <div class="skill-box"><h3>React</h3><p>Modern UI components</p></div>
+      <div class="skill-box"><h3>UI/UX</h3><p>Attractive visual experiences</p></div>
+      <div class="skill-box"><h3>Branding</h3><p>Design identity & colors</p></div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section projects" id="projects">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+      <div class="project" onclick="openLightbox(this)"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200" /><div class="project-name">Website Redesign</div></div>
+      <div class="project" onclick="openLightbox(this)"><img src="https://images.unsplash.com/photo-1527689368864-3a821dbccc34?q=80&w=1200" /><div class="project-name">Business Landing Page</div></div>
+      <div class="project" onclick="openLightbox(this)"><img src="https://images.unsplash.com/photo-1557804506-669a67965ba0?q=80&w=1200" /><div class="project-name">E-Commerce UI</div></div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section contact" id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>© 2025 MyPortfolio — All Rights Reserved</footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/your-number" target="_blank" class="whatsapp">💬</a>
+
+  <script>
+    // Hero Slider
+    const slides = document.querySelectorAll('.slide');
+    let currentSlide = 0;
+    setInterval(() => {
+      slides[currentSlide].classList.remove('active');
+      currentSlide = (currentSlide + 1) % slides.length;
+      slides[currentSlide].classList.add('active');
+    }, 4000);
+
+    // Sticky Navbar
+    const nav = document.querySelector('nav');
+    window.addEventListener('scroll', () => {
+      if(window.scrollY > 50) nav.classList.add('sticky');
+      else nav.classList.remove('sticky');
+    });
+
+    // Project Lightbox
+    function openLightbox(el){
+      const imgSrc = el.querySelector('img').src;
+      const lightbox = document.createElement('div');
+      lightbox.style.position='fixed';lightbox.style.inset=0;
+      lightbox.style.background='rgba(0,0,0,0.9)';lightbox.style.display='flex';
+      lightbox.style.alignItems='center';lightbox.style.justifyContent='center';
+      lightbox.style.zIndex=999;
+      const img = document.createElement('img');
+      img.src = imgSrc; img.style.maxWidth='90%'; img.style.maxHeight='90%';
+      lightbox.appendChild(img);
+      lightbox.addEventListener('click', ()=>lightbox.remove());
+      document.body.appendChild(lightbox);
+    }
+  </script>
+</body>
+</html>

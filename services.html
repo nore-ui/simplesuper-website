@@ -1,0 +1,210 @@
+<!-- FontAwesome & AOS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+<section class="bss-services">
+  <h2 data-aos="fade-down">Our <span>Services</span></h2>
+
+  <div class="flip-grid">
+
+    <!-- CARD -->
+    <div class="flip-card" data-aos="fade-up">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <i class="fas fa-cloud"></i>
+          <h3>Salesforce</h3>
+          <p>Empower your business with certified Salesforce CRM experts.</p>
+        </div>
+        <div class="flip-back">
+          <h3>Salesforce</h3>
+          <p>Drive sales, services, and growth with CRM & marketing cloud solutions.</p>
+          <a href="services/salesforce.html">Read More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD -->
+    <div class="flip-card" data-aos="fade-up" data-aos-delay="100">
+      <div class="flip-inner">
+        <div class="flip-front highlight">
+          <i class="fas fa-chart-line"></i>
+          <h3>Data Analytics</h3>
+        </div>
+        <div class="flip-back highlight">
+          <h3>Data Analytics</h3>
+          <p>BI tools, dashboards & advanced data visualization for decisions.</p>
+          <a href="services/data-analytics.html">Read More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD -->
+    <div class="flip-card" data-aos="fade-up" data-aos-delay="200">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <i class="fas fa-database"></i>
+          <h3>Database Management</h3>
+          <p>SQL, PostgreSQL, MongoDB & NoSQL optimization.</p>
+        </div>
+        <div class="flip-back">
+          <h3>Database</h3>
+          <p>Robust, secure & scalable database architectures.</p>
+          <a href="services/database.html">Read More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- CARD -->
+    <div class="flip-card" data-aos="fade-up" data-aos-delay="300">
+      <div class="flip-inner">
+        <div class="flip-front">
+          <i class="fas fa-bug"></i>
+          <h3>Quality Assurance</h3>
+          <p>Automation, testing & enterprise QA solutions.</p>
+        </div>
+        <div class="flip-back">
+          <h3>Quality Assurance</h3>
+          <p>Reliable systems through modern QA practices.</p>
+          <a href="services/qa.html">Read More</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+AOS.init({ duration: 900, once: true });
+
+// Mobile tap flip
+document.querySelectorAll('.flip-card').forEach(card => {
+  card.addEventListener('click', () => {
+    card.classList.toggle('active');
+  });
+});
+</script>
+<style>
+    body {
+  font-family: 'Poppins', sans-serif;
+  background:#ffffff;
+  margin:0;
+}
+
+/* SECTION */
+.bss-services {
+  padding:100px 80px;
+  text-align:center;
+}
+
+.bss-services h2 {
+  font-size:36px;
+  margin-bottom:60px;
+  color:#0f172a;
+}
+
+.bss-services span {
+  color:#f97316;
+}
+
+/* GRID */
+.flip-grid {
+  max-width:1320px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  column-gap:32px;
+  row-gap:48px;
+}
+
+/* CARD */
+.flip-card {
+  height:320px;
+  perspective:1400px;
+  cursor:pointer;
+}
+
+.flip-inner {
+  width:100%;
+  height:100%;
+  position:relative;
+  transition:0.7s ease;
+  transform-style:preserve-3d;
+}
+
+.flip-card:hover .flip-inner,
+.flip-card.active .flip-inner {
+  transform:rotateY(180deg);
+}
+
+/* FRONT / BACK */
+.flip-front,
+.flip-back {
+  position:absolute;
+  inset:0;
+  border-radius:16px;
+  padding:42px 36px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  backface-visibility:hidden;
+  background:#1f2f64;
+  color:#fff;
+  box-shadow:0 14px 40px rgba(0,0,0,.25);
+}
+
+.flip-front i {
+  font-size:42px;
+  color:#f97316;
+  margin-bottom:18px;
+}
+
+.flip-front h3,
+.flip-back h3 {
+  font-size:22px;
+  margin-bottom:14px;
+}
+
+.flip-front p,
+.flip-back p {
+  font-size:14px;
+  line-height:1.7;
+  opacity:.9;
+}
+
+/* ORANGE HIGHLIGHT CARD */
+.highlight {
+  background:#f97316;
+}
+
+.highlight i {
+  color:#fff;
+}
+
+.flip-back {
+  transform:rotateY(180deg);
+}
+
+.flip-back a {
+  margin-top:20px;
+  padding:10px 26px;
+  border-radius:25px;
+  background:#fff;
+  color:#1f2f64;
+  text-decoration:none;
+  font-size:14px;
+  font-weight:600;
+}
+
+
+@media(max-width:1200px){
+  .flip-grid { grid-template-columns:repeat(2,1fr); }
+}
+
+@media(max-width:768px){
+  .bss-services { padding:80px 24px; }
+  .flip-grid { grid-template-columns:1fr; }
+}
+
+</style>
